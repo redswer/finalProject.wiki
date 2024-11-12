@@ -113,12 +113,12 @@
 `
 
 // ** 로그인
-	@PostMapping("/login")
-	public ResponseEntity<User> login(@RequestBody User request) {
-		String id = request.getId();
-		String password = request.getPassword();	
+@PostMapping("/login")
+public ResponseEntity<User> login(@RequestBody User request) {
+	String id = request.getId();
+	String password = request.getPassword();	
 		
-		User entity = service.selectOne(id);
+	User entity = service.selectOne(id);
 		
 		if (entity != null && passwordEncoder.matches(password, entity.getPassword())) {
 			return new ResponseEntity<>(entity, HttpStatus.OK);
