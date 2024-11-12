@@ -108,7 +108,7 @@
 `
 </details>
 <details>
-<summary>LoginController.java</summary>
+<summary>LoginController.java (login)</summary>
 `
 
 	@PostMapping("/login")
@@ -238,7 +238,7 @@
 </details>
 
 <details>
-<summary>Login.JSX (script)</summary>
+<summary>UserController.java (findId)</summary>
 `
 
 	@PostMapping("/findId")
@@ -258,4 +258,8 @@
  💻 code
 <details>
 <summary>Login.JSX (script)</summary>
+</details>
+
+<details>
+<summary>UserController.java (findPassword)</summary>
 </details>
