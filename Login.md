@@ -105,6 +105,7 @@
             window.location.reload();
         });
     }
+
 ```
 </details>
 
