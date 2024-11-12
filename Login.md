@@ -6,6 +6,7 @@
  - 로그인 성공 시 session 생성 후 메인 페이지로 이동
 
  💻 코드
+ - 로그인
 <details>
 <summary>Login.JSX (script)</summary>
 ```
@@ -104,5 +105,28 @@
             window.location.reload();
         });
     }
+```
+</details>
+<details>
+<summary>LoginController.java</summary>
+```
+
+//	// ** 로그인
+	
+	@PostMapping("/login")
+	public ResponseEntity<User> login(@RequestBody User request) {
+		String id = request.getId();
+		String password = request.getPassword();	
+		
+		User entity = service.selectOne(id);
+		
+		if (entity != null && passwordEncoder.matches(password, entity.getPassword())) {
+			return new ResponseEntity<>(entity, HttpStatus.OK);
+		} else if (entity == null) {
+			return new ResponseEntity<>(HttpStatus.BAD_GATEWAY);
+		} else {
+			return new ResponseEntity<>(HttpStatus.UNAUTHORIZED);
+		}
+	}
 ```
 </details>
