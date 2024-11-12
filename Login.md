@@ -6,9 +6,10 @@
  - 로그인 성공 시 session 생성 후 메인 페이지로 이동
 
  💻 코드
- <details>
-  <summary>Login.JSX (script)</summary>
-   `
+<details>
+<summary>Login.JSX (script)</summary>
+```
+// ** 아이디 저장
     const [rememberID, setRememberID] = useState(false);
 
     useEffect(() => {
@@ -102,5 +103,5 @@
             window.location.reload();
         });
     }
-`
-  </details>
+```
+</details>
