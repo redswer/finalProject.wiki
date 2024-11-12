@@ -10,7 +10,6 @@
 <summary>Login.JSX (script)</summary>
 ```
     const [rememberID, setRememberID] = useState(false);
-    // ** 아이디 저장
     useEffect(() => {
         const saveID = localStorage.getItem('saveID');
         if (saveID != null && saveID != '') {
