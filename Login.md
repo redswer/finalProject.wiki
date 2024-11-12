@@ -5,8 +5,7 @@
  - 아이디 저장 체크박스 선택 후 로그인 후 다음 로그인 시 아이디가 저장되어 있는 상태 유지
  - 로그인 성공 시 session 생성 후 메인 페이지로 이동
 
- 💻 코드
- - 로그인
+ 💻 code
 <details>
 <summary>Login.JSX (script)</summary>
 `
@@ -129,4 +128,17 @@
 	}
 
 `
+</details>
+
+# ✔️ 아이디 찾기
+
+ 💻 code
+<details>
+<summary>Login.JSX (script)</summary>
+</details>
+
+# ✔️ 비밀번호 찾기
+ 💻 code
+<details>
+<summary>Login.JSX (script)</summary>
 </details>
