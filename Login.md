@@ -9,8 +9,6 @@
 <details>
 <summary>Login.JSX (script)</summary>
 ```
-function LogIn() {
-    const navigate = useNavigate();
 
     // ** 아이디 저장
     const [rememberID, setRememberID] = useState(false);
