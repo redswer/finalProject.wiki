@@ -9,8 +9,7 @@
  - 로그인
 <details>
 <summary>Login.JSX (script)</summary>
-```
-
+`
     // ** 아이디 저장
     const [rememberID, setRememberID] = useState(false);
 
@@ -106,14 +105,12 @@
         });
     }
 
-```
+`
 </details>
-
 <details>
 <summary>LoginController.java</summary>
-```
-
-//	// ** 로그인
+`
+// ** 로그인
 	
 	@PostMapping("/login")
 	public ResponseEntity<User> login(@RequestBody User request) {
@@ -129,6 +126,6 @@
 		} else {
 			return new ResponseEntity<>(HttpStatus.UNAUTHORIZED);
 		}
-	}
-```
+}
+`
 </details>
