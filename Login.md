@@ -5,7 +5,7 @@
  - 아이디 저장 체크박스 선택 후 로그인 후 다음 로그인 시 아이디가 저장되어 있는 상태 유지
  - 로그인 성공 시 session 생성 후 메인 페이지로 이동
 
- 💻 code
+### 💻 code
 <details>
 <summary>Login.JSX (script)</summary>
 
@@ -131,13 +131,14 @@
 
 </details>
 
- 📷 Views
+### 📷 Views
 <details>
 <summary>로그인 페이지 (기본)</summary>
 
 ![로그인 이미지](./views/user/Login.png)
 
 </details>
+---------
 
 # ✔️ 아이디 찾기
  - 이름, 생년월일, 전화번호가 일치하면 DB 에서 아이디를 반환
