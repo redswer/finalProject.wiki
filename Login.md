@@ -134,7 +134,7 @@
  📷 Views
 <details>
 <summary>로그인 페이지 (기본)</summary>
-<img src="./Login.png"></img>
+<img src="화면캡쳐/Login.png"></img>
 </details>
 
 # ✔️ 아이디 찾기
