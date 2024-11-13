@@ -148,6 +148,13 @@
 
 </details>
 
+<details>
+<summary>로그인 페이지 (로그인 버튼 활성화)</summary>
+
+![로그인 이미지](https://github.com/redswer/finalProject/blob/main/views/user/Login_valid_check_complete.png)
+
+</details>
+
 ---------
 
 # ✔️ 아이디 찾기
