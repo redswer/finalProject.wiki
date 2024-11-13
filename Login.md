@@ -543,12 +543,21 @@ export default FindUserInfo;
 ### 📷 views
 <details>
 <summary>비밀번호 찾기 (기본)</summary>
+
+![비밀번호 찾기](https://github.com/redswer/finalProject/blob/main/views/user/Findpass.png)
+
 </details>
 
 <details>
 <summary>비밀번호 찾기 (유효성 검사)</summary>
+
+![비밀번호 찾기](https://github.com/redswer/finalProject/blob/main/views/user/Findpass_valid_check.png)
+
 </details>
 
 <details>
 <summary>비밀번호 찾기 (확인 버튼 활성화)</summary>
+
+![비밀번호 찾기](https://github.com/redswer/finalProject/blob/main/views/user/Findpass_valid_check_complete.png)
+
 </details>
