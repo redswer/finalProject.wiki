@@ -8,8 +8,8 @@
  💻 code
 <details>
 <summary>Login.JSX (script)</summary>
-```
 
+```
     // ** 아이디 저장
     const [rememberID, setRememberID] = useState(false);
 
@@ -106,11 +106,12 @@
     }
 
 ```
+
 </details>
 <details>
 <summary>LoginController.java (login)</summary>
-```java
 
+```java
 	@PostMapping("/login")
 	public ResponseEntity<User> login(@RequestBody User request) {
 		String id = request.getId();
@@ -126,8 +127,8 @@
 			return new ResponseEntity<>(HttpStatus.UNAUTHORIZED);
 		}
 	}
-
 ```
+
 </details>
 
 # ✔️ 아이디 찾기
