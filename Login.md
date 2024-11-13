@@ -139,8 +139,8 @@
  💻 code
 <details>
 <summary>FindId.JSX (script)</summary>
-```javascript
 
+```javascript
     const navigate = useNavigate();
 
 
@@ -237,14 +237,14 @@
             }
         }
     }
-
 ```
+
 </details>
 
 <details>
 <summary>UserController.java (findId)</summary>
-```java
 
+```java
 	@PostMapping("/findId")
 	public ResponseEntity<String> findId(@RequestBody User request) {
 		String res = service.findId(request.getName(), request.getBirthday(), request.getPhone_number());
@@ -254,8 +254,8 @@
 			return new ResponseEntity<> ("입력하신 정보가 일치하지 않습니다.", HttpStatus.BAD_GATEWAY);
 		}
 	}
-
 ```
+
 </details>
 
 # ✔️ 비밀번호 찾기
