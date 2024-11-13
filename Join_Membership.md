@@ -284,3 +284,74 @@ export default SearchAddress;
 ```
 
 </details>
+
+### 📷 Views
+<details>
+<summary>필수 입력 섹션</summary>
+
+![필수 입력] (https://github.com/redswer/finalProject/blob/main/views/user/JoinMembership_basic_part.png)
+
+</details>
+
+<details>
+<summary>부가 정보 및 약관 동의 섹션</summary>
+
+![필수 입력] (https://github.com/redswer/finalProject/blob/main/views/user/JoinMembership_basic_part_valid_check_complete.png)
+
+</details>
+
+<details>
+<summary>유효성 검사</summary>
+
+![필수 입력] (https://github.com/redswer/finalProject/blob/main/views/user/JoinMembership_basic_part_valid_check.png)
+
+</details>
+
+<details>
+<summary>유효성 검사 통과</summary>
+
+![필수 입력] (https://github.com/redswer/finalProject/blob/main/views/user/JoinMembership_basic_part_valid_check_complete.png)
+
+</details>
+
+<details>
+<summary>주소 검색</summary>
+
+![필수 입력] (https://github.com/redswer/finalProject/blob/main/views/user/JoinMembership_select_part_search_address.png)
+
+</details>
+
+<details>
+<summary>주소 다음에 입력 체크박스 선택 시</summary>
+
+![필수 입력] (https://github.com/redswer/finalProject/blob/main/views/user/JoinMembership_select_part_check_search_address.png)
+
+</details>
+
+<details>
+<summary>이용 약관</summary>
+
+![필수 입력] (https://github.com/redswer/finalProject/blob/main/views/user/JoinMembership_modal.png)
+
+</details>
+
+<details>
+<summary>필수 이용 약관 미동의 시</summary>
+
+![필수 입력] (https://github.com/redswer/finalProject/blob/main/views/user/JoinMembership_modal_check.png)
+
+</details>
+
+<details>
+<summary>약관 전체 동의 체크 시</summary>
+
+![필수 입력] (https://github.com/redswer/finalProject/blob/main/views/user/JoinMembership_check_all.png)
+
+</details>
+
+<details>
+<summary>필수 동의 약관 체크 해제 시</summary>
+
+![필수 입력] (https://github.com/redswer/finalProject/blob/main/views/user/JoinMembership_not_check.png)
+
+</details>
