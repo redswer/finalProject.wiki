@@ -141,7 +141,6 @@
 
 </details>
 
-### 📷 Views
 <details>
 <summary>로그인 페이지 (유효성 검사)</summary>
 
