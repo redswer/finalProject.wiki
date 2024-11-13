@@ -8,7 +8,7 @@
  💻 code
 <details>
 <summary>Login.JSX (script)</summary>
-```javascript
+```
 
     // ** 아이디 저장
     const [rememberID, setRememberID] = useState(false);
