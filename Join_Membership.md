@@ -296,7 +296,7 @@ export default SearchAddress;
 <details>
 <summary>부가 정보 및 약관 동의 섹션</summary>
 
-![부가 정보 및 약관 동의](https://github.com/redswer/finalProject/blob/main/views/user/JoinMembership_basic_part_valid_check_complete.png)
+![부가 정보 및 약관 동의](https://github.com/redswer/finalProject/blob/main/views/user/JoinMembership_select_part.png)
 
 </details>
 
