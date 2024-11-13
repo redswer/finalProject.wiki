@@ -235,7 +235,7 @@ function SearchAddress({ onAddress_zip, onAddress, onAddress_detail }) {
 export default SearchAddress;
 ```
 
-<details>
+</details>
 
 <details>
 <summary>UserController.java</summary>
