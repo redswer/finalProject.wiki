@@ -163,7 +163,7 @@
 
 ### 💻 code
 <details>
-<summary>FindId.JSX (script)</summary>
+<summary>FindUserInfo.JSX (script)</summary>
 
 ```javascript
 import { Link } from "react-router-dom";
