@@ -161,7 +161,7 @@
 # 📌 회원정보 찾기
  - 아이디 찾기, 비밀번호 찾기를 각각 컴포넌트로 구분하여 탭 선택 방식으로 구현
 
- 💻 code
+### 💻 code
 <details>
 <summary>FindId.JSX (script)</summary>
 
