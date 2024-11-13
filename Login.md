@@ -8,7 +8,7 @@
  💻 code
 <details>
 <summary>Login.JSX (script)</summary>
-`
+```javascript
 
     // ** 아이디 저장
     const [rememberID, setRememberID] = useState(false);
@@ -105,11 +105,11 @@
         });
     }
 
-`
+```
 </details>
 <details>
 <summary>LoginController.java (login)</summary>
-`
+```java
 
 	@PostMapping("/login")
 	public ResponseEntity<User> login(@RequestBody User request) {
@@ -127,15 +127,18 @@
 		}
 	}
 
-`
+```
 </details>
 
 # ✔️ 아이디 찾기
+ - 이름, 생년월일, 전화번호가 일치하면 DB 에서 아이디를 반환
+ - 입력 창에서 focus 이동하면 유효성 검사 실시
+ - 유효성 검사 통과하면 찾기 버튼 활성화
 
  💻 code
 <details>
 <summary>FindId.JSX (script)</summary>
-`
+```javascript
 
     const navigate = useNavigate();
 
@@ -234,12 +237,12 @@
         }
     }
 
-`
+```
 </details>
 
 <details>
 <summary>UserController.java (findId)</summary>
-`
+```java
 
 	@PostMapping("/findId")
 	public ResponseEntity<String> findId(@RequestBody User request) {
@@ -251,10 +254,12 @@
 		}
 	}
 
-`
+```
 </details>
 
 # ✔️ 비밀번호 찾기
+ - 
+
  💻 code
 <details>
 <summary>Login.JSX (script)</summary>
