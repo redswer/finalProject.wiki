@@ -135,7 +135,7 @@
 <details>
 <summary>로그인 페이지 (기본)</summary>
 
-![로그인 이미지](./views/user/Login.png)
+![로그인 이미지](https://github.com/redswer/finalProject/blob/main/views/user/Login.png)
 
 </details>
 
