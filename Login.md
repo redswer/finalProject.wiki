@@ -131,6 +131,12 @@
 
 </details>
 
+ 📷 Views
+<details>
+<summary>로그인 페이지 (기본)</summary>
+<img src="./Login.png"></img>
+</details>
+
 # ✔️ 아이디 찾기
  - 이름, 생년월일, 전화번호가 일치하면 DB 에서 아이디를 반환
  - 입력 창에서 focus 이동하면 유효성 검사 실시
