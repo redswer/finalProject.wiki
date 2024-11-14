@@ -133,7 +133,7 @@
 
 ### 📷 Views
 <details>
-<summary>로그인 페이지 (기본)</summary>
+<summary>ログイン·ページ (基本)</summary>
 
 ![로그인 이미지](https://github.com/redswer/finalProject/blob/main/views/user/Login.png)
 
@@ -142,14 +142,14 @@
 </details>
 
 <details>
-<summary>로그인 페이지 (유효성 검사)</summary>
+<summary>ログイン·ページ (有効性検査)</summary>
 
 ![로그인 이미지](https://github.com/redswer/finalProject/blob/main/views/user/Login_vaild_check.png)
 
 </details>
 
 <details>
-<summary>로그인 페이지 (로그인 버튼 활성화)</summary>
+<summary>ログイン·ページ (ログインボタンを有効にした時)</summary>
 
 ![로그인 이미지](https://github.com/redswer/finalProject/blob/main/views/user/Login_valid_check_complete.png)
 
@@ -158,8 +158,8 @@
 ---------
 
 
-# 📌 회원정보 찾기
- - 아이디 찾기, 비밀번호 찾기를 각각 컴포넌트로 구분하여 탭 선택 방식으로 구현
+# 📌 会員情報検索
+ - ID検索、パスワード検索をそれぞれcomponentに区分し、タブ選択方式で実装。
 
 ### 💻 code
 <details>
@@ -222,10 +222,10 @@ export default FindUserInfo;
 
 </details>
 
-## ✔️ 아이디 찾기
- - 이름, 생년월일, 전화번호가 일치하면 DB 에서 아이디를 반환
- - 입력 창에서 focus 이동하면 유효성 검사 실시
- - 유효성 검사 통과하면 찾기 버튼 활성화
+## ✔️ ID検索
+ - 名前、生年月日、電話番号が一致するとDBからIDを返す。
+ - 入力ウィンドウでfocusが移動すると、有効性検査を実施。
+ - 有効性チェックを通過すると、検索ボタンを有効にする。
 
  💻 code
 <details>
@@ -351,7 +351,7 @@ export default FindUserInfo;
 
 ### 📷 Views
 <details>
-<summary>아이디 찾기 (기본)</summary>
+<summary>ID検索 (基本)</summary>
 
 ![아이디 찾기](https://github.com/redswer/finalProject/blob/main/views/user/Findid.png)
 
@@ -360,14 +360,14 @@ export default FindUserInfo;
 </details>
 
 <details>
-<summary>아이디 찾기 (유효성 검사)</summary>
+<summary>ID検索 (有効性検査)</summary>
 
 ![아이디 찾기](https://github.com/redswer/finalProject/blob/main/views/user/Findid_valid_check.png)
 
 </details>
 
 <details>
-<summary>아이디 찾기 (확인 버튼 활성화)</summary>
+<summary>ID検索 (確認ボタンの有効化時)</summary>
 
 ![아이디 찾기](https://github.com/redswer/finalProject/blob/main/views/user/Find_id_vaild_check_complete.png)
 
@@ -375,10 +375,10 @@ export default FindUserInfo;
 
 ---------
 
- ## ✔️ 비밀번호 찾기
- - 아이디, 이름, 생년월일, 전화번호가 일치하면 새로운 비밀번호를 메일(아이디) 로 전송
- - 입력 창에서 focus 이동하면 유효성 검사 실시
- - 유효성 검사 통과하면 찾기 버튼 활성화
+ ## ✔️ パスワード検索
+ - ID、名前、生年月日、電話番号が一致すると新しいパスワードをメール(ID)で送信。
+ - 入力ウィンドウでfocusが移動すると、有効性検査を実施。
+ - 有効性チェックを通過すると、検索ボタンを有効にする。
 
 ### 💻 code
 <details>
@@ -542,21 +542,21 @@ export default FindUserInfo;
 
 ### 📷 views
 <details>
-<summary>비밀번호 찾기 (기본)</summary>
+<summary>パスワード検索 (基本)</summary>
 
 ![비밀번호 찾기](https://github.com/redswer/finalProject/blob/main/views/user/Findpass.png)
 
 </details>
 
 <details>
-<summary>비밀번호 찾기 (유효성 검사)</summary>
+<summary>パスワード検索 (有効性検査)</summary>
 
 ![비밀번호 찾기](https://github.com/redswer/finalProject/blob/main/views/user/Findpass_valid_check.png)
 
 </details>
 
 <details>
-<summary>비밀번호 찾기 (확인 버튼 활성화)</summary>
+<summary>パスワード検索 (確認ボタンの有効化時)</summary>
 
 ![비밀번호 찾기](https://github.com/redswer/finalProject/blob/main/views/user/Findpass_valid_check_complete.png)
 
